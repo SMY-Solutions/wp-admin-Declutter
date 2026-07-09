@@ -1,0 +1,15 @@
+# Build output and temporary directories
+dist/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
