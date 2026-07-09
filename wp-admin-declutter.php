@@ -1,10 +1,10 @@
 <?php
 /**
  * Plugin Name: WP Admin Declutter
- * Plugin URI: https://github.com/your-username/wp-admin-declutter
+ * Plugin URI: https://github.com/SMY-Solutions/wp-admin-Declutter
  * Description: Hides promotional/upsell admin notices, marketing banners, and dashboard widgets. Safe by design — only removes known promotional hooks and custom rules you define.
  * Version: 1.2.0
- * Author: WP Admin Declutter Contributors
+ * Author: SMY Solutions
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: wp-admin-declutter
